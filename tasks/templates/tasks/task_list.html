@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task List</title>
+</head>
+<body>
+    <h1>welcome to my world</h1>
+    <ul>
+        {% for task in tasks %}
+            <li>{{ task.title }} - {{ task.description }} {% if task.completed %}(Completed){% endif %}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
